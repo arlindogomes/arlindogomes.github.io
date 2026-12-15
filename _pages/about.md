@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: PhD Student in Computer Science (UFPE) · Researcher at ISI-TICS / Senai-PE · Product Designer
+subtitle: PhD Candidate in Computer Science (UFPE) · XR Researcher at ISI-TICS (SENAI-PE)
 
 profile:
   align: right
@@ -153,19 +153,6 @@ Currently, I am a Researcher at **ISI-TICS / Senai-PE**, developing extended rea
   </ul>
 </div>
 
-<div class="cv-entry">
-  <div class="cv-entry-header">
-    <span class="cv-entry-title">Prepress Technician / Graphic Designer</span>
-    <span class="cv-entry-date">Mar 2011 – Feb 2013</span>
-  </div>
-  <div class="cv-entry-org">Gráfica Layout · Recife, Brazil</div>
-  <p>Working as a technician preparing files of different types for print.</p>
-  <ul>
-    <li>Creation of graphic design material</li>
-    <li>Preparation of files for printing</li>
-  </ul>
-</div>
-
 ## Education
 
 <div class="cv-entry">
@@ -173,7 +160,7 @@ Currently, I am a Researcher at **ISI-TICS / Senai-PE**, developing extended rea
     <span class="cv-entry-title">PhD Student in Computer Science</span>
     <span class="cv-entry-date">2024 – Present</span>
   </div>
-  <div class="cv-entry-org">Federal University of Pernambuco (UFPE) · Recife, Brazil</div>
+  <div class="cv-entry-org">Universidade Federal de Pernambuco (UFPE) · Recife, Brazil</div>
 </div>
 
 <div class="cv-entry">
@@ -181,7 +168,7 @@ Currently, I am a Researcher at **ISI-TICS / Senai-PE**, developing extended rea
     <span class="cv-entry-title">Master's in Design</span>
     <span class="cv-entry-date">2022</span>
   </div>
-  <div class="cv-entry-org">Federal University of Pernambuco (UFPE) · Recife, Brazil</div>
+  <div class="cv-entry-org">Universidade Federal de Pernambuco · Recife, Brazil</div>
 </div>
 
 <div class="cv-entry">
@@ -250,7 +237,23 @@ Currently, I am a Researcher at **ISI-TICS / Senai-PE**, developing extended rea
   <div class="cv-entry-org"><strong>Gomes</strong>, Soares, Simões &amp; Correia · <em>IHC</em></div>
 </div>
 
-## Awards
+## Awards & Grants
+
+<div class="cv-entry">
+  <div class="cv-entry-header">
+    <span class="cv-entry-title">VIS Inclusivity Scholarship</span>
+    <span class="cv-entry-date">2025</span>
+  </div>
+  <div class="cv-entry-org">IEEE VIS</div>
+</div>
+
+<div class="cv-entry">
+  <div class="cv-entry-header">
+    <span class="cv-entry-title">Academic Travel Support</span>
+    <span class="cv-entry-date">2025</span>
+  </div>
+  <div class="cv-entry-org">Graduate Program in Computer Science (PPGCC), CIn/UFPE</div>
+</div>
 
 <div class="cv-entry">
   <div class="cv-entry-header">
