@@ -26,8 +26,8 @@ toc:
   }
   .post article h2 {
     margin-top: 2.25rem;
-    margin-bottom: 1rem;
-    padding-bottom: 0.3rem;
+    margin-bottom: 2rem;
+    padding-bottom: 0.5rem;
     border-bottom: 1px solid var(--global-divider-color);
   }
   .cv-entry {
