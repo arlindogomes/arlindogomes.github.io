@@ -1,17 +1,13 @@
 {
   "basics": {
     "name": "Arlindo Gomes",
-    "label": "PhD Student · Researcher · Product Designer",
+    "label": "PhD Student in Computer Science · Researcher · Product Designer",
     "image": "",
     "email": "agsn@cin.ufpe.br",
-    "phone": "+55 81 98123-8209",
     "url": "https://arlindogomes.github.io",
-    "summary": "Brazilian PhD Student born in Recife, Brazil. Working as a Researcher and Product Designer implementing interfaces, building experiments, and developing user analysis on a diverse set of projects on Extended Realities (XR), Computer Vision, and Data Visualization.",
+    "summary": "Brazilian PhD Student in Computer Science based in Recife, Brazil. Working as a Researcher and Product Designer implementing interfaces, building experiments, and developing user analysis on a diverse set of projects on Extended Realities (XR), Computer Vision, and Data Visualization.",
     "location": {
-      "address": "Rua Presidente Washington Luiz, 281 APT 403",
-      "postalCode": "50730-620",
       "city": "Recife",
-      "countryCode": "BR",
       "region": "Pernambuco, Brazil"
     },
     "profiles": [

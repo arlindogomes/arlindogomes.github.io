@@ -1,8 +1,5 @@
-# this file contains the social media links and usernames of the author
-# the socials will be displayed in the order they are defined here
-# for more information, please refer to the documentation of jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
-cv_pdf: /assets/rendercv/rendercv_output/Arlindo_Gomes_CV.pdf # path to your CV PDF file
-email: agsn@cin.ufpe.br # your email address
-github_username: arlindogomes # your GitHub user name
+# Social media links displayed in the navbar (when enable_navbar_social: true)
+cv_pdf: /assets/pdf/Arlindo_Gomes_CV.pdf
+email: agsn@cin.ufpe.br
+github_username: arlindogomes
 # linkedin_username: # your LinkedIn user name
-rss_icon: true # comment this line to hide the RSS icon
