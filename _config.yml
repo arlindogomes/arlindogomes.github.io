@@ -27,38 +27,8 @@ icon: 🥽                        # favicon (emoji); pode trocar por imagem em /
 # -----------------------------------------------------------------------------
 # Site pessoal  → url: https://SEU-USUARIO.github.io   e  baseurl: ""
 # Site de projeto → url: https://SEU-USUARIO.github.io e  baseurl: "/nome-do-repo"
-url: "https://arlindogomes.github.io/"    # TODO
-baseurl: ""                             # TODO (vazio para site pessoal)
-
-# -----------------------------------------------------------------------------
-# Jekyll Scholar (página /publications lê _bibliography/papers.bib)
-# Seu nome fica em negrito nas listas de autores:
-# -----------------------------------------------------------------------------
-scholar:
-  last_name: [Gomes]
-  first_name: [Arlindo, A.]
-
-  style: apa
-  locale: en
-  source: /_bibliography/
-  bibliography: papers.bib
-  bibliography_template: bib
-  bibtex_filters: [latex, smallcaps, superscript]
-  replace_strings: true
-  join_strings: true
-  details_dir: bibliography
-  details_link: Details
-  query: "@*"
-  group_by: year
-  group_order: descending
-
-# -----------------------------------------------------------------------------
-# Google Fonts (mantido do setup anterior)
-# -----------------------------------------------------------------------------
-third_party_libraries:
-  google_fonts:
-    url:
-      fonts: "https://fonts.googleapis.com/css?family=Inter:300,400,500,600,700|Fraunces:400,600,700|JetBrains+Mono:400,500|Material+Icons&display=swap"
+url: "https://arlindogomes.github.io"
+baseurl: ""
 
 # -----------------------------------------------------------------------------
 # Theme
@@ -391,8 +361,8 @@ display_categories: ["external-services"] # these categories will be displayed o
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Einstein]
-  first_name: [Albert, A.]
+  last_name: [Gomes]
+  first_name: [Arlindo, A.]
 
   style: apa
   locale: en
@@ -581,7 +551,7 @@ third_party_libraries:
     version: "5.5.0"
   google_fonts:
     url:
-      fonts: "https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap"
+      fonts: "https://fonts.googleapis.com/css?family=Inter:300,400,500,600,700|Fraunces:400,600,700|JetBrains+Mono:400,500|Material+Icons&display=swap"
   highlightjs:
     integrity:
       css:

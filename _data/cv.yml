@@ -1,94 +1,220 @@
-# =============================================================================
-# CV — Arlindo Gomes (formato do al-folio)
-# Tipos de seção: map | time_table | nested_time_table | list
-# =============================================================================
+cv:
+  name: Arlindo Gomes
+  location: Recife, Pernambuco, Brazil
+  email: agsn@cin.ufpe.br
+  phone: "+55 81 98123-8209"
+  website: https://arlindogomes.github.io
+  social_networks:
+    - network: GitHub
+      username: arlindogomes
 
-- title: General Information
-  type: map
-  contents:
-    - name: Full Name
-      value: Arlindo Gomes
-    - name: Role
-      value: PhD Student · Researcher · Product Designer
-    - name: Location
-      value: Recife, Pernambuco, Brazil
-    - name: Phone
-      value: +55 81 98123.8209
-    - name: Languages
-      value: Portuguese (native), English (proficient), French (beginner)
+  sections:
+    Summary:
+      - Brazilian PhD Student in Computer Science born in Recife, Brazil. Working as a Researcher and Product Designer implementing interfaces, building experiments, and developing user analysis on a diverse set of projects on Extended Realities (XR), Computer Vision, and Data Visualization.
 
-- title: Education
-  type: time_table
-  contents:
-    - title: PhD Student in Computer Science
-      institution: Federal University of Pernambuco (UFPE), Recife, Brazil
-      year: 2024 – present
-    - title: Masters in Design
-      institution: Federal University of Pernambuco (UFPE), Recife, Brazil
-      year: 2022
-    - title: Undergrad in Digital Games
-      institution: UNIAESO, Olinda, Brazil
-      year: 2016
+    Experience:
+      - company: ISI-TICS / Senai-PE
+        position: Researcher
+        location: Recife, Brazil
+        start_date: 2025-06
+        end_date: present
+        summary: Working on the development of extended reality projects with internal (within SENAI's Network) and external partners.
+        highlights:
+          - Leading a team of junior researchers
+          - Development of XR demos/PoC for internal projects
+          - Development of MR project for logistics
+          - Development of AR DataViz project for Oil & Gas
+          - Development of 3D Art for future projects
 
-- title: Experience
-  type: time_table
-  contents:
-    - title: Researcher
-      institution: ISI-TICS / Senai-PE, Recife, Brazil
-      year: Jun 2025 – present
-      description:
-        - Working on the development of extended reality projects with internal (within SENAI's Network) and external partners.
-        - Leading a small team of researchers.
-        - Development of VR demos for internal projects.
-        - Development of MR project for logistics.
+      - company: Voxar Labs
+        position: UX Researcher
+        location: Recife, Brazil
+        start_date: 2024-01
+        end_date: 2025-08
+        highlights:
+          - Construction, application, and analysis of usability tests in computer vision projects
+          - Development of 3D environments for AI projects
 
-    - title: Researcher / Designer
-      institution: Voxar Labs, Recife, Brazil
-      year: Jan 2024 – Aug 2025
-      description:
-        - Working alongside external partners on research and development (R&D) projects.
-        - Developing new technology and services for extended reality and computer vision applications.
-        - Extensive desk research on UX for XR.
-        - Construction of processes and frameworks for virtual reality interaction.
-        - Construction, application, and analysis of usability tests in VR and computer vision.
-        - Development of academic papers on HCI, XR, and Interaction.
-        - Development of 3D assets and environments for content creation.
+      - company: Pocketfisio
+        position: Product Designer
+        location: Recife, Brazil
+        start_date: 2022-05
+        end_date: 2023-11
+        summary: Working on the development of a solution from the ground-up, working as a generalist doing research and visual design.
+        highlights:
+          - User research
+          - Development of Design System
+          - UI Development
 
-    - title: Product Designer
-      institution: Pocketfisio, Recife, Brazil
-      year: May 2022 – Dec 2023
-      description:
-        - Working on the development of a solution from the ground-up as a generalist (research and visual design).
-        - User research.
-        - Development of design system.
-        - UI development.
+      - company: Voxar Labs
+        position: UX Researcher / 3D Artist
+        location: Recife, Brazil
+        start_date: 2018-07
+        end_date: 2022-12
+        highlights:
+          - Construction of processes and frameworks for virtual reality interaction
+          - Development of 3D assets and environments for a BIM AR software
 
-    - title: Researcher / Designer
-      institution: Voxar Labs, Recife, Brazil
-      year: Jul 2018 – Dec 2022
-      description:
-        - Research and development (R&D) on extended reality and computer vision applications with external partners.
+      - company: Freelancer
+        position: Freelancer 3D Artist
+        location: Recife, Brazil
+        start_date: 2014-11
+        end_date: 2018-07
+        summary: Working directly with clients on the development of 3D architectural visualization projects.
 
-- title: Certifications
-  type: time_table
-  contents:
-    - title: UI Design
-      institution: UI Boost
-      year: 2023
-    - title: Product Design
-      institution: Mergo
-      year: Jun 2022
-    - title: Product Research
-      institution: Mergo
-      year: Jan 2022
+      - company: Poligonus Arquitetura
+        position: 3D Artist Internship
+        location: Recife, Brazil
+        start_date: 2014-02
+        end_date: 2014-11
+        summary: Working as a 3D Art Intern on 3D architectural visualization.
 
-- title: Publications
-  type: list
-  contents:
-    - "<b>A. Gomes</b>, Brito, Morais, Ferreira. “How Do Data Journalists Design Maps to Tell Stories?” IEEE Transactions on Visualization and Computer Graphics (IEEE VIS), 2025."
-    - Silva, Valença, <b>A. Gomes</b>, Figueiredo, Teichrieb. “GoThrough — A tool to render and interact with arbitrary planar transformative portals.” Entertainment Computing, vol. 44, 2023."
-    - Jacome, <b>A. Gomes</b>, Costa, Figueiredo, Abreu, Porciuncula, Brant, Alves, Correia, Teichrieb, Quintino, da Silva, Santos, Pinho. “Parallax Engine — Head Controlled Motion Parallax Using Notebooks' RGB Camera.” SVR, 2021."
-    - Valença, Silva, Chaves, <b>A. Gomes</b>, Figueiredo, Cossio, Tandel, Lima, Simões, Teichrieb. “Real-time Monocular 6DoF Tracking of Textureless Objects…” VISAPP, 2021."
-    - "<b>A. Gomes</b>, Figueiredo, Correia, Teichrieb, Quintino, da Silva, Santos, Pinho. “Extended by Design — A Toolkit for Creation of XR Experiences.” IEEE ISMAR, 2020."
-    - Silva, Valença, <b>A. Gomes</b>, Figueiredo, Teichrieb. “GoThrough — A tool for creating and visualizing impossible 3D worlds using portals.” SBGames, 2020. 🏆 Best Paper."
-    - "<b>A. Gomes</b>, Soares, Simões, Correia. “Art accessibility for blind people — A process to create and understand photography.” IHC, 2019."
+      - company: WorkViz
+        position: 3D Artist
+        location: Recife, Brazil
+        start_date: 2013-08
+        end_date: 2013-12
+        summary: Working as a 3D Artist on 3D architectural visualization.
+        highlights:
+          - 3D Modelling
+          - Post-Processing of Images
+
+      - company: Gráfica Layout
+        position: Prepress Technician / Graphic Designer
+        location: Recife, Brazil
+        start_date: 2011-03
+        end_date: 2013-02
+        summary: Working as a technician preparing files of different types for print.
+        highlights:
+          - Creation of graphic design material
+          - Preparation of files for printing
+
+    Education:
+      - institution: Federal University of Pernambuco (UFPE)
+        area: Computer Science
+        degree: PhD Student
+        location: Recife, Brazil
+        start_date: 2024
+        end_date: present
+
+      - institution: Federal University of Pernambuco (UFPE)
+        area: Design
+        degree: Master's
+        location: Recife, Brazil
+        date: 2022
+
+      - institution: UNIAESO
+        area: Digital Games
+        degree: Undergrad
+        location: Olinda, Brazil
+        date: 2016
+
+    Publications:
+      - title: "How Do Data Journalists Design Maps to Tell Stories?"
+        authors:
+          - "*Arlindo Gomes*"
+          - Brito
+          - Morais
+          - Ferreira
+        journal: IEEE TVCG (IEEE VIS)
+        date: 2025
+
+      - title: "GoThrough: A tool to render and interact with arbitrary planar transformative portals"
+        authors:
+          - Silva
+          - Valença
+          - "*Arlindo Gomes*"
+          - Figueiredo
+          - Teichrieb
+        journal: Entertainment Computing 44
+        date: 2023
+
+      - title: "Parallax Engine: Head Controlled Motion Parallax Using Notebooks' RGB Camera"
+        authors:
+          - Jacome
+          - "*Arlindo Gomes*"
+          - Costa
+          - Figueiredo
+          - Abreu
+          - Porciuncula
+          - Brant
+          - Alves
+          - Correia
+          - Teichrieb
+          - Silva
+          - Santos
+          - Pinho
+        journal: SVR
+        date: 2021
+
+      - title: "Real-time Monocular 6DoF Tracking of Textureless Objects"
+        authors:
+          - Valença
+          - Silva
+          - Chaves
+          - "*Arlindo Gomes*"
+          - Figueiredo
+          - Cossio
+          - Tandel
+          - Lima
+          - Simões
+          - Teichrieb
+        journal: VISAPP
+        date: 2021
+
+      - title: "Extended by Design: A Toolkit for Creation of XR Experiences"
+        authors:
+          - "*Arlindo Gomes*"
+          - Figueiredo
+          - Correia
+          - Teichrieb
+          - Quintino
+          - da Silva
+          - Santos
+          - Pinho
+        journal: ISMAR
+        date: 2020
+
+      - title: "GoThrough: a tool for creating and visualizing impossible 3D worlds using portals"
+        authors:
+          - Silva
+          - Valença
+          - "*Arlindo Gomes*"
+          - Figueiredo
+          - Teichrieb
+        journal: SBGames (Best Paper)
+        date: 2020
+
+      - title: "Art accessibility for blind people: A process to create and understand photography"
+        authors:
+          - "*Arlindo Gomes*"
+          - Soares
+          - Simões
+          - Correia
+        journal: IHC
+        date: 2019
+
+    Certifications:
+      - name: Product Design
+        summary: Mergo
+        date: 2022-06
+
+      - name: Product Research
+        summary: Mergo
+        date: 2022-01
+
+      - name: Marquise (ArchViz)
+        summary: Saga
+        date: 2013-01
+
+      - name: Start (Graphic Design)
+        summary: Saga
+        date: 2010-07
+
+    Languages:
+      - label: Portuguese
+        details: Native speaker
+      - label: English
+        details: Proficient speaker
+      - label: French
+        details: Beginner
