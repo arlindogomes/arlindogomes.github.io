@@ -2,7 +2,6 @@ cv:
   name: Arlindo Gomes
   location: Recife, Pernambuco, Brazil
   email: agsn@cin.ufpe.br
-  website: https://arlindogomes.github.io
   social_networks:
     - network: GitHub
       username: arlindogomes
@@ -77,16 +76,6 @@ cv:
         highlights:
           - 3D Modelling
           - Post-Processing of Images
-
-      - company: Gráfica Layout
-        position: Prepress Technician / Graphic Designer
-        location: Recife, Brazil
-        start_date: 2011-03
-        end_date: 2013-02
-        summary: Working as a technician preparing files of different types for print.
-        highlights:
-          - Creation of graphic design material
-          - Preparation of files for printing
 
     Education:
       - institution: Federal University of Pernambuco (UFPE)
